@@ -466,13 +466,8 @@
       font-size: 14.5px;
       color: var(--muted);
     }
-    .contact-links a { transition: color .2s ease; }
+    .contact-links a { padding: 8px 2px; transition: color .2s ease; }
     .contact-links a:hover { color: var(--accent); }
-    .contact-foot {
-      margin: 22px 0 0;
-      font-size: 13px;
-      color: var(--muted);
-    }
 
     /* ---------- footer ---------- */
     .site-footer {
@@ -512,6 +507,10 @@
       .card-links { gap: 18px; }
       .site-footer { font-size: 11.5px; }
     }
+
+    @media (max-width: 460px) {
+      .hero-actions .btn { flex: 1 1 100%; }
+    }
   </style>
 </head>
 <body>
@@ -534,6 +533,7 @@
         <p class="hero-sub">Mahasiswa Teknologi Informasi di Universitas Muhammadiyah Yogyakarta. Saya mengerjakan aplikasi dari basis data sampai antarmuka, dengan fokus pada hal yang sederhana dan benar-benar dipakai.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#proyek">Lihat proyek</a>
+          <a class="btn btn-ghost" href="cv-rakha-miftahu-zahran.pdf" download>Unduh CV</a>
           <a class="btn btn-ghost" href="https://github.com/Rakha-arch" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
       </div>
@@ -665,17 +665,17 @@
       <div class="about">
         <div>
           <h2>Tentang saya</h2>
-          <p>Saya belajar dengan membangun. Setiap proyek di atas dimulai dari masalah kecil di sekitar saya, lalu dikerjakan sampai bisa dipakai orang lain — bukan sekadar demo. Sekarang saya memperdalam sisi data: API, basis data, dan cara membuat catatan tetap rapi saat aplikasi tumbuh.</p>
+          <p>Saya belajar dengan membangun — dan dengan mengorganisir. Di KMTI UMY saya mengurus program pengembangan mahasiswa dan menjadi panitia beberapa agenda prodi; di luar itu saya menulis aplikasi web dan Android sampai bisa dipakai orang lain, bukan sekadar demo. Sekarang saya memperdalam sisi data: API, basis data, dan cara menjaga catatan tetap rapi saat aplikasi tumbuh.</p>
         </div>
 
         <dl class="timeline">
           <div>
-            <dt>2026 — Kini</dt>
-            <dd>Menempuh studi Teknologi Informasi di Universitas Muhammadiyah Yogyakarta sambil mengerjakan proyek web dan Android.</dd>
+            <dt>2024 — Kini</dt>
+            <dd>S1 Teknologi Informasi, Universitas Muhammadiyah Yogyakarta. Aktif di kepengurusan KMTI UMY.</dd>
           </div>
           <div>
             <dt>2025 — 2026</dt>
-            <dd>Membangun empat proyek: Pustakaku, IndoRegion API, SportaSync, dan Pantrify.</dd>
+            <dd>Pengurus Divisi PSDM KMTI UMY dan panitia agenda prodi (TEnTI SpectaWave, IT Phoria Fest, MATAF TI) — sambil membangun Pustakaku, IndoRegion API, SportaSync, dan Pantrify.</dd>
           </div>
         </dl>
       </div>
@@ -683,8 +683,11 @@
       <div class="contact-card" id="kontak">
         <h2>Ada masalah yang perlu dipecahkan?</h2>
         <p class="note">Terbuka untuk magang, kolaborasi proyek, dan diskusi teknis.</p>
-        <a class="contact-mail" href="https://github.com/Rakha-arch" target="_blank" rel="noopener noreferrer">github.com/Rakha-arch</a>
-        <p class="contact-foot">Balasan tercepat lewat GitHub — repositori dan kontak ada di sana.</p>
+        <a class="contact-mail" href="mailto:rakhazahran31@gmail.com">rakhazahran31@gmail.com</a>
+        <div class="contact-links">
+          <a href="https://github.com/Rakha-arch" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/rakha-zahran-2645a633b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
       </div>
     </section>
   </main>
